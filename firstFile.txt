@@ -1,10 +1,10 @@
-first
-second
+first  updated in git_1
+second updated in git_1
 third
 forth
 fifth
 sixth
 seventh
 eighth
-ninth
-tenth
+ninth updated in git_1
+tenth updated in gin_1
