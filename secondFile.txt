@@ -1,5 +1,7 @@
 first  updated in git_1
 second updated in git_1
+first  updated in git_2
+second updated in git_2
 third
 forth
 fifth
