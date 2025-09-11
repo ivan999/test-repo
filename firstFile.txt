@@ -1,8 +1,8 @@
 first  updated in git_1
 second updated in git_1
 third
-forth
-fifth
+forth  git_1 updated the line
+fifth  git_1 updated the line
 sixth
 seventh
 eighth
